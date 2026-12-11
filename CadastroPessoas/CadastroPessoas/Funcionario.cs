@@ -1,0 +1,30 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CadastroPessoas
+{
+    public  class Funcionario : Pessoa
+    {
+        public decimal Salario;
+        public Funcionario(string nome, int idade, decimal salario)
+            : base(nome, idade)
+        {
+            Salario = salario;
+        }
+        public decimal CalcularBonus()
+        {
+            return Salario * .10m;     
+         }
+        
+        public void ExibirDadosFuncionario()
+        {
+          
+          Console.WriteLine("Salario: " + Salario);
+            Console.WriteLine("Bônus: " + CalcularBonus());
+            Apresentar();
+        }
+    }
+}
