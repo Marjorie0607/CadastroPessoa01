@@ -11,6 +11,12 @@ namespace CadastroPessoas
         public string Nome;
         public int Idade;
 
+        public Pessoa(string nome, int Idade)
+        {
+            Nome = nome;
+            Idade = Idade;
+        }
+
         public void Apresentar()
         {
             Console.WriteLine("Nome:  " + Nome);
